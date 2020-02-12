@@ -1,4 +1,4 @@
-Terms Of Service
+# Terms Of Service
 
 These Terms of Service agreement (‘Terms of Service’) governs your use of SESH. The Terms of Service elaborate the terms and conditions by which you may use our online and/or mobile services, web site, and software provided on or in connection with the service (collectively, the functionality provided being referred to as the ‘Services’).
 
